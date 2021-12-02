@@ -10,8 +10,16 @@ Welcome to the softail.github.io-test wiki!
 # Gray
 ```
 
- 
-```diff 
-# POST
+```json
+   GET
+```
+```html
+   POST
+```
+```js
+   PATCH
+```
+```css
+   DEL
 ```
 
