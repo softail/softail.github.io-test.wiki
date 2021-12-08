@@ -26,5 +26,12 @@ Welcome to the softail.github.io-test wiki!
 
 ```php
 <?php
-echo "1";
+
+class Test
+{
+    public __construct()
+    {
+        echo "1";
+    }
+}
 ```
